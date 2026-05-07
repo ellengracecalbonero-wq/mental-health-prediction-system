@@ -1,0 +1,143 @@
+/* styles.css - Shared styles (same as original design) */
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f7f5f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* For login page only - centered */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* For register page - same as original (not vertically centered) */
+.register-container {
+    width: 400px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.logo {
+    width: 180px;
+    margin-bottom: 0px;
+}
+
+.main-title {
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #5a2d2d;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #5a2d2d;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5a2d2d;
+}
+
+.gender {
+    text-align: left;
+    margin: 10px 0;
+    color: #5a2d2d;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+select:focus {
+    outline: none;
+    border-color: #5a2d2d;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #5a2d2d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #7a3b3b;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.login-link {
+    margin-top: 15px;
+    display: block;
+    color: #5a2d2d;
+    text-decoration: none;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}
+
+.register-link {
+    margin-top: 15px;
+    display: block;
+    color: #5a2d2d;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
